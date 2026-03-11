@@ -1,0 +1,7 @@
+flask 
+streamlit 
+langchain 
+langchain-openai 
+chromadb 
+langchain-community
+langchain-core
